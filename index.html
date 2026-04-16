@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Noir</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0E0E0E">
+</head>
+<body>
+
+  <!-- Navegación -->
+  <nav class="nav">
+    <span class="nav-logo">Maison&nbsp;Noir</span>
+    <ul class="nav-links">
+      <li><a href="#">Colección</a></li>
+      <li><a href="#">Editorial</a></li>
+      <li><a href="#">Atelier</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Temporada 2025 — Primavera</p>
+      <h1 class="hero-title">
+        La nueva<br>
+        <em>elegancia</em><br>
+        comienza aquí.
+      </h1>
+      <p class="hero-sub">
+        Prendas diseñadas para quienes viven la moda como un lenguaje propio.
+        Materiales de primera selección, cortes que perduran.
+      </p>
+      <div class="btn-group">
+        <button onclick="mostrarMensaje(event)">Explorar colección</button>
+        <button class="btn-ghost">Lookbook</button>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-pattern"></div>
+      <div class="hero-center-text">M</div>
+      <div class="hero-badge">
+        <div class="badge-num">SS</div>
+        <div class="badge-label">2025</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee animado -->
+  <div class="marquee-strip">
+    <div class="marquee-inner">
+      <span class="marquee-word">Moda</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Atelier</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Haute Couture</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Primavera</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Nueva Colección</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Moda</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Atelier</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Haute Couture</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Primavera</span>
+      <span class="marquee-word accent">✦</span>
+      <span class="marquee-word">Nueva Colección</span>
+      <span class="marquee-word accent">✦</span>
+    </div>
+  </div>
+
+  <!-- Categorías -->
+  <div class="categories">
+    <div class="cat-item">
+      <div class="cat-dot">
+        <svg viewBox="0 0 16 16" fill="none" stroke="#8A8278" stroke-width="1">
+          <rect x="3" y="2" width="10" height="12" rx="1"/>
+          <line x1="5" y1="5" x2="11" y2="5"/>
+          <line x1="5" y1="8" x2="11" y2="8"/>
+        </svg>
+      </div>
+      <div>
+        <div class="cat-name">Colección</div>
+        <div class="cat-count">42 prendas</div>
+      </div>
+    </div>
+
+    <div class="cat-item">
+      <div class="cat-dot">
+        <svg viewBox="0 0 16 16" fill="none" stroke="#8A8278" stroke-width="1">
+          <circle cx="8" cy="6" r="3"/>
+          <path d="M3 14c0-3 2.5-5 5-5s5 2 5 5"/>
+        </svg>
+      </div>
+      <div>
+        <div class="cat-name">Atelier</div>
+        <div class="cat-count">Diseño exclusivo</div>
+      </div>
+    </div>
+
+    <div class="cat-item">
+      <div class="cat-dot">
+        <svg viewBox="0 0 16 16" fill="none" stroke="#8A8278" stroke-width="1">
+          <path d="M8 2l1.5 3.5L13 6l-2.5 2.5.5 3.5L8 10.5 5 12l.5-3.5L3 6l3.5-.5z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="cat-name">Ediciones</div>
+        <div class="cat-count">Piezas limitadas</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra de estado PWA -->
+  <div class="status-bar">
+    <div class="status-dot"></div>
+    <span class="status-text">Aplicación disponible offline</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+  <script>
+    function mostrarMensaje(event) {
+      const btn = event.target;
+      const original = btn.textContent;
+      btn.textContent = 'Bienvenida a la colección ✦';
+      btn.style.background = '#B8986A';
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.style.background = '';
+      }, 2000);
+    }
+s
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+     .then(() => console.log('Service Worker registrado'));
+    }
+  </script>
+
+</body>
+</html>
